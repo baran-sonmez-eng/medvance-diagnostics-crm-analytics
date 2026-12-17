@@ -1,0 +1,39 @@
+Name,Account.External_Id__c,Type,StageName,Amount,CloseDate,LeadSource,Loss_Reason__c
+Vistula - VitaMon Fleet Expansion,ACC-001,New Device Sale,Closed Won,78000,2026-04-22,Clinical Demo,
+Anatolia - SonoVue X400 Expansion,ACC-002,New Device Sale,Closed Won,92000,2026-06-18,Clinical Demo,
+RheinCare - BioChem AutoLab Expansion,ACC-003,New Device Sale,Closed Won,62000,2026-07-20,Clinical Demo,
+Bosphorus - VitaMon Fleet Expansion,ACC-004,New Device Sale,Closed Won,62000,2026-10-01,Clinical Demo,
+Baltic - SonoVue X400 Expansion,ACC-005,New Device Sale,Closed Won,62000,2026-03-12,Clinical Demo,
+Bavaria - BioChem AutoLab Expansion,ACC-006,New Device Sale,Closed Won,34000,2026-05-05,Clinical Demo,
+Ankara - VitaMon Fleet Expansion,ACC-007,New Device Sale,Closed Won,22000,2026-07-02,Clinical Demo,
+Silesia - SonoVue X400 Expansion,ACC-008,New Device Sale,Closed Won,22000,2026-11-07,Inbound Web,
+Elbe - BioChem AutoLab Expansion,ACC-009,New Device Sale,Closed Won,78000,2026-05-07,Inbound Web,
+Aegean - VitaMon Fleet Expansion,ACC-010,New Device Sale,Closed Won,78000,2026-05-02,Inbound Web,
+Krakow - SonoVue X400 Expansion,ACC-011,New Device Sale,Closed Won,22000,2026-02-15,Inbound Web,
+Anatolia - Annual Service Contract,ACC-002,Maintenance Renewal,Closed Won,4500,2026-05-07,Inbound Web,
+RheinCare - Annual Service Contract,ACC-003,Maintenance Renewal,Closed Won,4500,2026-01-26,Inbound Web,
+Bosphorus - Annual Service Contract,ACC-004,Maintenance Renewal,Closed Won,11000,2026-02-15,Referral,
+Baltic - Annual Service Contract,ACC-005,Maintenance Renewal,Closed Won,21000,2026-05-11,Referral,
+Bavaria - Annual Service Contract,ACC-006,Maintenance Renewal,Closed Won,11000,2026-09-15,Referral,
+Ankara - Annual Service Contract,ACC-007,Maintenance Renewal,Closed Won,7500,2026-10-13,Medical Fair,
+Silesia - Annual Service Contract,ACC-008,Maintenance Renewal,Closed Won,7500,2026-10-29,Medical Fair,
+Krakow - Diagnostic Device Tender,ACC-011,New Device Sale,Closed Lost,58000,2026-09-19,Medical Fair,Price
+MainGate - Diagnostic Device Tender,ACC-012,New Device Sale,Closed Lost,19500,2026-09-19,Medical Fair,Price
+Poznan - Diagnostic Device Tender,ACC-013,New Device Sale,Closed Lost,42000,2026-04-27,Medical Fair,Price
+Marmara - Diagnostic Device Tender,ACC-014,New Device Sale,Closed Lost,16000,2026-03-10,Inbound Web,Price
+Lodz - Diagnostic Device Tender,ACC-015,New Device Sale,Closed Lost,42000,2026-07-20,Clinical Demo,Price
+Baltic - Diagnostic Device Tender,ACC-005,New Device Sale,Closed Lost,42000,2026-08-18,Medical Fair,Price
+Vistula - Diagnostic Device Tender,ACC-001,New Device Sale,Closed Lost,42000,2026-02-16,Medical Fair,Competitor
+Anatolia - Maintenance Package Renewal,ACC-002,Maintenance Renewal,Closed Lost,8800,2026-03-11,Inbound Web,Technical Specs
+Bavaria - Maintenance Package Renewal,ACC-006,Maintenance Renewal,Closed Lost,3200,2026-08-14,Clinical Demo,Budget Delayed
+Ankara - Maintenance Package Renewal,ACC-007,Maintenance Renewal,Closed Lost,8800,2026-07-12,Referral,Competitor
+Vistula - Q1 MedTech Procurement,ACC-001,New Device Sale,Qualification,24000,2027-01-15,Clinical Demo,
+RheinCare - Q1 MedTech Procurement,ACC-003,New Device Sale,Qualification,38000,2027-01-08,Inbound Web,
+Baltic - Q1 MedTech Procurement,ACC-005,New Device Sale,Qualification,85000,2027-02-10,Referral,
+Ankara - Q1 MedTech Procurement,ACC-007,New Device Sale,Clinical Demo,38000,2027-02-07,Medical Fair,
+Elbe - Q1 MedTech Procurement,ACC-009,New Device Sale,Clinical Demo,38000,2027-01-19,Clinical Demo,
+Krakow - Q1 MedTech Procurement,ACC-011,New Device Sale,Clinical Demo,68000,2027-01-15,Inbound Web,
+Poznan - 2027 AMC Renewal,ACC-013,Maintenance Renewal,Proposal/Quote,6200,2027-02-09,Referral,
+Lodz - 2027 AMC Renewal,ACC-015,Maintenance Renewal,Proposal/Quote,6200,2026-12-21,Medical Fair,
+Anatolia - 2027 AMC Renewal,ACC-002,Maintenance Renewal,Negotiation,6200,2026-12-26,Clinical Demo,
+Bosphorus - 2027 AMC Renewal,ACC-004,Maintenance Renewal,Negotiation,9800,2027-01-05,Inbound Web,

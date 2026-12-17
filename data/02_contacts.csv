@@ -1,0 +1,26 @@
+FirstName,LastName,Account.External_Id__c,Title,Email,Phone,Buying_Role__c
+Anna,Kowalska,ACC-001,Chief Medical Officer,anna.kowalska@vistulamedical.example,+48-22-555-0200,Decision Maker
+Piotr,Nowak,ACC-001,Head of Biomedical Engineering,piotr.nowak@vistulamedical.example,+48-22-555-0201,Technical Evaluator
+Elif,Yilmaz,ACC-002,Procurement Manager,elif.yilmaz@anatoliahearti.example,+90-212-555-0202,Procurement
+Kerem,Demir,ACC-002,Biomedical Engineer,kerem.demir@anatoliahearti.example,+90-212-555-0203,Technical Evaluator
+Lukas,Weber,ACC-003,Chief Medical Officer,lukas.weber@rheincareklini.example,+49-30-555-0204,Decision Maker
+Hannah,Mueller,ACC-003,Head of Biomedical Engineering,hannah.mueller@rheincareklini.example,+49-30-555-0205,Technical Evaluator
+Zeynep,Kaya,ACC-004,Procurement Manager,zeynep.kaya@bosphoruspriva.example,+90-216-555-0206,Procurement
+Burak,Celik,ACC-004,Biomedical Engineer,burak.celik@bosphoruspriva.example,+90-216-555-0207,Technical Evaluator
+Marek,Zielinski,ACC-005,Chief Medical Officer,marek.zielinski@balticregional.example,+48-58-555-0208,Decision Maker
+Katarzyna,Wisniewska,ACC-005,Head of Biomedical Engineering,katarzyna.wisniewska@balticregional.example,+48-58-555-0209,Technical Evaluator
+Jonas,Schneider,ACC-006,Procurement Manager,jonas.schneider@bavariamedtech.example,+49-89-555-0210,Procurement
+Sophie,Fischer,ACC-006,Biomedical Engineer,sophie.fischer@bavariamedtech.example,+49-89-555-0211,Technical Evaluator
+Deniz,Aydin,ACC-007,Chief Medical Officer,deniz.aydin@ankaracentralm.example,+90-312-555-0212,Decision Maker
+Murat,Arslan,ACC-007,Head of Biomedical Engineering,murat.arslan@ankaracentralm.example,+90-312-555-0213,Technical Evaluator
+Tomasz,Wojcik,ACC-008,Procurement Manager,tomasz.wojcik@silesiacarehos.example,+48-71-555-0214,Procurement
+Magdalena,Kaminska,ACC-008,Biomedical Engineer,magdalena.kaminska@silesiacarehos.example,+48-71-555-0215,Technical Evaluator
+Tobias,Hoffmann,ACC-009,Chief Medical Officer,tobias.hoffmann@elbesurgicaldi.example,+49-40-555-0216,Decision Maker
+Lena,Becker,ACC-009,Head of Biomedical Engineering,lena.becker@elbesurgicaldi.example,+49-40-555-0217,Technical Evaluator
+Selin,Sahin,ACC-010,Procurement Manager,selin.sahin@aegeanmemorial.example,+90-232-555-0218,Procurement
+Emre,Yildiz,ACC-010,Biomedical Engineer,emre.yildiz@aegeanmemorial.example,+90-232-555-0219,Technical Evaluator
+Jakub,Lewandowski,ACC-011,Clinic Director,jakub.lewandowski@krakowdiagnost.example,+48-12-555-0220,Decision Maker
+Felix,Richter,ACC-012,Clinic Director,felix.richter@maingatehealth.example,+49-69-555-0221,Decision Maker
+Agnieszka,Szymanska,ACC-013,Clinic Director,agnieszka.szymanska@poznanmedlabcl.example,+48-61-555-0222,Decision Maker
+Ceren,Ozturk,ACC-014,Clinic Director,ceren.ozturk@marmaraoutpati.example,+90-224-555-0223,Decision Maker
+Lukasz,Dabrowski,ACC-015,Clinic Director,lukasz.dabrowski@lodzimagingcar.example,+48-42-555-0224,Decision Maker

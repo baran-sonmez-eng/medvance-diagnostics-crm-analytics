@@ -1,0 +1,16 @@
+External_Id__c,Name,BillingCity,BillingCountry,Type,Hospital_Tier__c,Phone
+ACC-001,Vistula Medical Center,Warsaw,Poland,Private Hospital,Tier 1 - Large,+48-22-555-0101
+ACC-002,Anatolia Heart & Imaging Hospital,Istanbul,Türkiye,Private Hospital,Tier 1 - Large,+90-212-555-0102
+ACC-003,RheinCare Klinikum,Berlin,Germany,Public Hospital,Tier 1 - Large,+49-30-555-0103
+ACC-004,Bosphorus Private Hospital,Istanbul,Türkiye,Private Hospital,Tier 1 - Large,+90-216-555-0104
+ACC-005,Baltic Regional Hospital,Gdansk,Poland,Public Hospital,Tier 2 - Mid,+48-58-555-0105
+ACC-006,Bavaria MedTech Hospital,Munich,Germany,Private Hospital,Tier 2 - Mid,+49-89-555-0106
+ACC-007,Ankara Central Medical Hospital,Ankara,Türkiye,Public Hospital,Tier 2 - Mid,+90-312-555-0107
+ACC-008,Silesia Care Hospital,Wroclaw,Poland,Private Hospital,Tier 2 - Mid,+48-71-555-0108
+ACC-009,Elbe Surgical & Diagnostics,Hamburg,Germany,Private Hospital,Tier 2 - Mid,+49-40-555-0109
+ACC-010,Aegean Memorial Hospital,Izmir,Türkiye,Private Hospital,Tier 2 - Mid,+90-232-555-0110
+ACC-011,Krakow Diagnostic Clinic,Krakow,Poland,Diagnostic Clinic,Tier 3 - Clinic,+48-12-555-0111
+ACC-012,MainGate Health Clinic,Frankfurt,Germany,Diagnostic Clinic,Tier 3 - Clinic,+49-69-555-0112
+ACC-013,Poznan MedLab Clinic,Poznan,Poland,Diagnostic Clinic,Tier 3 - Clinic,+48-61-555-0113
+ACC-014,Marmara Outpatient Clinic,Bursa,Türkiye,Diagnostic Clinic,Tier 3 - Clinic,+90-224-555-0114
+ACC-015,Lodz Imaging & Care Clinic,Lodz,Poland,Diagnostic Clinic,Tier 3 - Clinic,+48-42-555-0115

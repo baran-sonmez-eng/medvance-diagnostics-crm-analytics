@@ -1,0 +1,57 @@
+Subject,Account.External_Id__c,Asset.External_Id__c,Type,Priority,Status,Reported_Date__c,Downtime_Hours__c,Root_Cause__c
+Critical reagent module fault - BL-2024-001,ACC-001,AST-002,Breakdown Repair,Critical - Device Down,Escalated,2026-11-27,38,Sensor/Hardware
+Critical reagent module fault - BL-2024-002,ACC-001,AST-003,Breakdown Repair,Critical - Device Down,Working,2026-11-23,39,Sensor/Hardware
+ECG lead module replacement - VM-2024-001,ACC-001,AST-001,Breakdown Repair,Medium,New,2026-11-20,6,Sensor/Hardware
+Transducer probe calibration check - SV-2026-001,ACC-001,AST-005,Preventive Calibration,High,New,2026-11-26,2,Scheduled Maintenance
+Transducer probe calibration check - SV-2026-002,ACC-001,AST-006,Preventive Calibration,High,Working,2026-11-26,2,Scheduled Maintenance
+Optical sensor error during run - BL-2025-003,ACC-003,AST-014,Breakdown Repair,Critical - Device Down,Working,2026-12-02,30,Sensor/Hardware
+Scheduled annual calibration ticket - SV-2025-003,ACC-002,AST-009,Preventive Calibration,Low,New,2026-12-02,2,Scheduled Maintenance
+Analyzer fluidics / sensor alarm - BL-2024-004,ACC-003,AST-016,Breakdown Repair,Critical - Device Down,Closed,2024-12-21,38,Sensor/Hardware
+Analyzer fluidics / sensor alarm - BL-2024-005,ACC-004,AST-020,Breakdown Repair,Critical - Device Down,Closed,2026-06-09,37,Sensor/Hardware
+Analyzer fluidics / sensor alarm - BL-2024-006,ACC-004,AST-021,Breakdown Repair,Critical - Device Down,Closed,2026-05-02,47,Sensor/Hardware
+Analyzer fluidics / sensor alarm - BL-2024-007,ACC-005,AST-024,Breakdown Repair,Critical - Device Down,Closed,2026-06-26,45,Sensor/Hardware
+Analyzer fluidics / sensor alarm - BL-2024-008,ACC-006,AST-027,Breakdown Repair,Critical - Device Down,Closed,2024-09-11,39,Sensor/Hardware
+Analyzer fluidics / sensor alarm - BL-2025-009,ACC-006,AST-028,Breakdown Repair,High,Closed,2026-03-03,30,Sensor/Hardware
+Analyzer fluidics / sensor alarm - BL-2025-010,ACC-008,AST-032,Breakdown Repair,High,Closed,2025-06-19,30,Software/Calibration
+Ultrasound imaging artifact / probe issue - SV-2025-003,ACC-002,AST-009,Breakdown Repair,High,Closed,2026-11-16,17,Software/Calibration
+Ultrasound imaging artifact / probe issue - SV-2025-004,ACC-002,AST-010,Breakdown Repair,High,Closed,2026-01-01,8,Sensor/Hardware
+Ultrasound imaging artifact / probe issue - SV-2025-005,ACC-003,AST-013,Breakdown Repair,High,Closed,2025-07-09,8,Software/Calibration
+Ultrasound imaging artifact / probe issue - SV-2024-006,ACC-003,AST-015,Breakdown Repair,Medium,Closed,2026-05-01,17,Sensor/Hardware
+Ultrasound imaging artifact / probe issue - SV-2025-007,ACC-004,AST-018,Breakdown Repair,Medium,Closed,2026-11-13,16,Software/Calibration
+Ultrasound imaging artifact / probe issue - SV-2025-008,ACC-004,AST-019,Breakdown Repair,Medium,Closed,2025-12-04,16,Sensor/Hardware
+Ultrasound imaging artifact / probe issue - SV-2025-009,ACC-005,AST-023,Breakdown Repair,Medium,Closed,2026-06-07,8,Software/Calibration
+Monitor SpO2 alarm / cable check - VM-2024-003,ACC-002,AST-007,Breakdown Repair,Medium,Closed,2025-03-30,2,User Error
+Monitor SpO2 alarm / cable check - VM-2024-004,ACC-002,AST-008,Breakdown Repair,Medium,Closed,2026-05-28,2,Software/Calibration
+Monitor SpO2 alarm / cable check - VM-2024-005,ACC-002,AST-011,Breakdown Repair,Low,Closed,2026-09-22,2,User Error
+Monitor SpO2 alarm / cable check - VM-2024-006,ACC-002,AST-012,Breakdown Repair,Low,Closed,2025-09-11,3,Software/Calibration
+Annual preventive calibration & safety test - VM-2024-001,ACC-001,AST-001,Preventive Calibration,Medium,Closed,2026-11-07,1,Scheduled Maintenance
+Annual preventive calibration & safety test - BL-2024-002,ACC-001,AST-003,Preventive Calibration,Low,Closed,2026-01-20,2,Scheduled Maintenance
+Annual preventive calibration & safety test - SV-2026-001,ACC-001,AST-005,Preventive Calibration,Low,Closed,2026-07-22,1,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2024-003,ACC-002,AST-007,Preventive Calibration,Medium,Closed,2026-07-26,4,Scheduled Maintenance
+Annual preventive calibration & safety test - SV-2025-003,ACC-002,AST-009,Preventive Calibration,Low,Closed,2026-02-01,3,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2024-005,ACC-002,AST-011,Preventive Calibration,Low,Closed,2026-09-16,2,Scheduled Maintenance
+Annual preventive calibration & safety test - SV-2025-005,ACC-003,AST-013,Preventive Calibration,Medium,Closed,2026-01-18,3,Scheduled Maintenance
+Annual preventive calibration & safety test - SV-2024-006,ACC-003,AST-015,Preventive Calibration,Low,Closed,2026-02-07,3,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2024-007,ACC-003,AST-017,Preventive Calibration,Low,Closed,2026-09-19,2,Scheduled Maintenance
+Annual preventive calibration & safety test - SV-2025-008,ACC-004,AST-019,Preventive Calibration,Medium,Closed,2026-10-07,3,Scheduled Maintenance
+Annual preventive calibration & safety test - BL-2024-006,ACC-004,AST-021,Preventive Calibration,Low,Closed,2026-11-18,3,Scheduled Maintenance
+Annual preventive calibration & safety test - SV-2025-009,ACC-005,AST-023,Preventive Calibration,Low,Closed,2025-09-24,1,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2026-009,ACC-005,AST-025,Preventive Calibration,Medium,Closed,2026-05-05,4,Scheduled Maintenance
+Annual preventive calibration & safety test - BL-2024-008,ACC-006,AST-027,Preventive Calibration,Low,Closed,2025-10-08,1,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2024-011,ACC-007,AST-029,Preventive Calibration,Low,Closed,2026-03-17,2,Scheduled Maintenance
+Annual preventive calibration & safety test - SV-2024-011,ACC-007,AST-031,Preventive Calibration,Medium,Closed,2025-03-15,3,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2026-012,ACC-008,AST-033,Preventive Calibration,Low,Closed,2026-03-16,3,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2025-013,ACC-009,AST-035,Preventive Calibration,Low,Closed,2026-05-10,2,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2026-015,ACC-010,AST-037,Preventive Calibration,Medium,Closed,2026-05-01,3,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2024-016,ACC-011,AST-039,Preventive Calibration,Low,Closed,2026-07-07,4,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2024-018,ACC-012,AST-041,Preventive Calibration,Low,Closed,2025-12-17,3,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2024-019,ACC-013,AST-043,Preventive Calibration,Medium,Closed,2025-10-06,1,Scheduled Maintenance
+Annual preventive calibration & safety test - SV-2025-015,ACC-015,AST-045,Preventive Calibration,Low,Closed,2026-11-17,1,Scheduled Maintenance
+Annual preventive calibration & safety test - BL-2024-001,ACC-001,AST-002,Preventive Calibration,Low,Closed,2025-07-25,2,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2024-002,ACC-001,AST-004,Preventive Calibration,Medium,Closed,2025-03-16,1,Scheduled Maintenance
+Annual preventive calibration & safety test - SV-2026-002,ACC-001,AST-006,Preventive Calibration,Low,Closed,2026-06-10,2,Scheduled Maintenance
+Annual preventive calibration & safety test - VM-2024-004,ACC-002,AST-008,Preventive Calibration,Low,Closed,2026-06-07,3,Scheduled Maintenance
+Initial installation & clinical handover - VM-2026-017,ACC-011,AST-040,Installation,Medium,Closed,2026-10-22,2,Scheduled Maintenance
+Initial installation & clinical handover - SV-2026-001,ACC-001,AST-005,Installation,Medium,Closed,2026-09-07,2,Scheduled Maintenance
+Initial installation & clinical handover - SV-2026-013,ACC-010,AST-038,Installation,Medium,Closed,2026-08-11,4,Scheduled Maintenance
+Initial installation & clinical handover - VM-2026-015,ACC-010,AST-037,Installation,Medium,Closed,2026-11-08,3,Scheduled Maintenance
